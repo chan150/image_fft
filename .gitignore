@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project specific
+# lena.png
+# fft_result.png
+# fft_enhanced_result.png
+# fft_multiscale_result.png
